@@ -9,9 +9,9 @@ that tutorial.
 The concepts covered
 in that tutorial include: 
 
-* [[Events|Events]] - the verbs
-* [[Commands|Commands]] - requests that emit events
-* [[Errors|Errors]] -  reasons why a command is rejected
-* [[Aggregate|Aggregate]]s - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
-* [[BusinessInvariants|BusinessInvariants]] - business rules
-* [[ReadModels|ReadModels]] - the queries
+* [[Event|Event]] - the verbs
+* [[Command|Command]] - requests that emit events
+* [[Error|Error]] -  reasons why a command is rejected
+* [[Aggregate|Aggregate]] - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
+* [[BusinessInvariant|BusinessInvariant]] - business rules
+* [[ReadModel|ReadModel]] - the queries
