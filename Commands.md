@@ -11,4 +11,10 @@ Sometimes there is a one-to-one relationship
 between a command and event, 
 and the names are similar.
 
+Note that when handling commands,
+they should only need the data
+in the command
+and in the [[Aggregate|Aggregate]] instance
+that is associated with the command.
+
 _[[Home|Home]]_
