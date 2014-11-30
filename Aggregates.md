@@ -7,8 +7,8 @@ from another.
 This can be HARD to do.
 It forces us to identify
 separate business concepts
-and split them on
-[[ConsistencyBoundaries|ConsistencyBoundaries]].
+and split them on a 
+[[ConsistencyBoundary|ConsistencyBoundary]].
 
 
 _[[Home|Home]]_
