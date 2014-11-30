@@ -27,6 +27,6 @@ It reminds me of the write-leveling
 and column-oriented projections 
 in Stonbreaker's C-Store (http://db.csail.mit.edu/projects/cstore/)
 as well as the Prevalent System design pattern
-in Prevayler (http://prevayler.org/ and PetrGlad/python-prevayler)
+in Prevayler (http://prevayler.org/ and https://github.com/PetrGlad/python-prevayler)
 
 _[[Home|Home]]_
