@@ -12,6 +12,6 @@ in that tutorial include:
 * [[Events|Events]] - the verbs
 * [[Commands|Commands]] - requests that emit events
 * [[Errors|Errors]] -  reasons why a command is rejected
-* [[Aggregates|Aggregates]] - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
+* [[Aggregate|Aggregate]]s - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
 * [[BusinessInvariants|BusinessInvariants]] - business rules
 * [[ReadModels|ReadModels]] - the queries
