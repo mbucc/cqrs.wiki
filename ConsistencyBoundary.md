@@ -8,19 +8,19 @@ to ensure a business rule is met.
 
 For example, if you were writing software
 to model a poker game,
-one invariant is that
-player names must be unique.
+and you need to tell players apart,
+then the player names must be unique.
 So, the boundary must be around
 the set of all players
 that participate
 (whether or not they are playing
 this Wednesday night).
 
-Another business invariant
+Another rule
 is that the total pay-out for a game
 must equal the total pay-in.
-For this business rule,
-the line is drawn around a game.
+In this case,
+the line is drawn around a specific game.
 
 http://geekswithblogs.net/Optikal/archive/2013/04/07/152643.aspx
 
