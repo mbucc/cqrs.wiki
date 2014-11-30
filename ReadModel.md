@@ -19,5 +19,14 @@ It is not necessary to
 store the [[ReadModel|ReadModel]]s
 in a different database
 than the [[Aggregate|Aggregate]]s.
+However,
+in some cases taking that approach
+can lead to really good performance.
+
+It reminds me of the write-leveling 
+and column-oriented projections 
+in Stonbreaker's C-Store (http://db.csail.mit.edu/projects/cstore/)
+as well as the Prevalent System design pattern
+in Prevayler (http://prevayler.org/ and PetrGlad/python-prevayler)
 
 _[[Home|Home]]_
