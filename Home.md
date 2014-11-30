@@ -14,3 +14,4 @@ in that tutorial include:
 * [[Errors|Errors]] -  reasons why a command is rejected
 * [[Aggregates|Aggregates]] - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
 * [[BusinessInvariants|BusinessInvariants]] - business rules
+* [[ReadModels|ReadModels]] - the queries
