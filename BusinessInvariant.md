@@ -1,6 +1,6 @@
 The are business rules
 and are enforced
-inside a [[Aggregates|Aggregates]].
+inside an [[Aggregate|Aggregate]].
 
 For example,
 * A user name must be unique
