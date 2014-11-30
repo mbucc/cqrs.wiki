@@ -6,11 +6,11 @@ This wiki contains some of my notes
 made while reading through
 that tutorial.
 
-The first step
-when creating a design 
-that makes different routines responsible
-for commands and queries
-is to think about what things happen 
-in your system.  
+The concepts covered
+in that tutorial include: 
 
-These are the [[Events|Events]].
+* [[Events|Events]] - the verbs
+* [[Commands|Commands]] - requests that emit events
+* [[Errors|Errors]] -  reasons why a command is rejected
+* [[Aggregates|Aggregates]] - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
+* [[BusinessInvariants|BusinessInvariants]] - business rules
