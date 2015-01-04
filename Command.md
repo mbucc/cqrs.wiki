@@ -1,3 +1,5 @@
+_[[Home|Home]]_
+
 Requests that can be accepted or rejected. 
 A request emits zero or more events.
 
@@ -20,5 +22,3 @@ that is associated with the command.
 The Edument FAQ specifies that
 every Command should only have one [[Aggregate|Aggregate]];
 see http://cqrs.nu/Faq/command-handlers.
-
-_[[Home|Home]]_
