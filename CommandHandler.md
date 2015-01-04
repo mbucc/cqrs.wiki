@@ -8,7 +8,7 @@ One sequence of steps is:
 
 1. Validate the command on its own merits.
 2. Validate the command on the current state of the aggregate.
-3. If validation is successful, 0..n events (1 is common).
+3. If validation is successful, fire 0..n events (1 is common).
 4. Attempt to persist the new events. If there's a concurrency conflict during this step, either give up, or retry things.
 
 ## Persistence
