@@ -2,7 +2,9 @@ _[[Home|Home]]_
 
 The things that store current state.
 In the tutorial,
-every tab is it's own aggregate instance.
+which models a restaurant and it's tables,
+every tab for each table
+is a different aggregate instance.
 
 Each aggregate is independent
 from another.
