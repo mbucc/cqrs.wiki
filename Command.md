@@ -17,4 +17,8 @@ in the command
 and in the [[Aggregate|Aggregate]] instance
 that is associated with the command.
 
+The Edument FAQ specifies that
+every Command should only have one Aggregate;
+see http://cqrs.nu/Faq/command-handlers.
+
 _[[Home|Home]]_
