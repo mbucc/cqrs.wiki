@@ -18,4 +18,4 @@ Saving events is the only place a CQRS system needs to worry about concurrency.
 
 If these two sequence #'s are not the same, than some other thread or process updated the aggregate.
 
-Theoretically, since the command + aggregate hold all the required state, it should be possible to re-play the missed events from the data store and then play the new event onto the aggregate, and then retry the save. [Maybe with a failsafe of a hard limit on the number of times the handler tries this process.  -- Mark]
+Theoretically, since the command + aggregate hold all the required state, it should be possible to re-play the missed events from the data store and then play the new event onto the aggregate, and then retry the save. [A hard limit on the number of times the handler retries this process seems like a good idea.  -- Mark]
