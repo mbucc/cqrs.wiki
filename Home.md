@@ -11,7 +11,7 @@ in that tutorial include:
 
 * [[Event|Event]] - the verbs
 * [[Command|Command]] - requests that emit events
-* [[CommandHandler|CommandHandler]] - receives a command and returns result from the command's aggregate
+* [[CommandHandler|CommandHandler]] - receives a command and returns a result
 * [[Error|Error]] -  reasons why a command is rejected
 * [[Aggregate|Aggregate]] - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
 * [[BusinessInvariant|BusinessInvariant]] - business rules
