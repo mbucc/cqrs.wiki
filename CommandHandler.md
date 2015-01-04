@@ -3,6 +3,7 @@ From: http://cqrs.nu/Faq/command-handlers
 A command handler receives a command, tries to "apply" it, and returns either success or error.
 
 One sequence of steps is:
+
 1. Validate the command on its own merits.
 2. Validate the command on the current state of the aggregate.
 3. If validation is successful, 0..n events (1 is common).
@@ -11,7 +12,10 @@ One sequence of steps is:
 ## Persistence
 
 Saving events is the only place a CQRS system needs to worry about concurrency.
+
 1. event store: knows sequence # of the last event applied to the command's aggregate
 2. command handler: knows the sequence # of the last event it read
 
 If these two sequence #'s are not the same, than some other thread or process updated the aggregate.
+
+Theoretically, since the command + aggregate hold all the required state, it should be possible to re-play the missed events from the data store and then play the new event onto the aggregate, and then retry the save. [Maybe with a failsafe of a hard limit on the number of times the handler tries this process.  -- Mark]
