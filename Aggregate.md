@@ -1,3 +1,5 @@
+_[[Home|Home]]_
+
 The things that store current state.
 In the tutorial,
 every tab is it's own aggregate instance.
@@ -9,6 +11,3 @@ It forces us to identify
 separate business concepts
 and split them on a 
 [[ConsistencyBoundary|ConsistencyBoundary]].
-
-
-_[[Home|Home]]_
