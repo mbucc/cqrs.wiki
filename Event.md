@@ -1,6 +1,6 @@
 _[[Home|Home]]_
 
-As opposed to commands,
+As opposed to [[Command|Command]]s,
 which may or may not happen,
 events are things that did happen.
 
