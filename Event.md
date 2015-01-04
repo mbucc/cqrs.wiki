@@ -1,3 +1,5 @@
+_[[Home|Home]]_
+
 The events are the verbs 
 in your problem domain.
 They are things that happen 
@@ -11,5 +13,3 @@ For example:
 * CommentAdded
 * FeebackGiven
 * SiteFunctionalityUpdated
-
-_[[Home|Home]]_
