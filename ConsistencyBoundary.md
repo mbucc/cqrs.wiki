@@ -1,6 +1,8 @@
+_[[Home|Home]]_
+
 I took a lot of notes on this concept
-because it seemed like this 
-is where the "art" is involved.
+because it seems
+pretty subjective.
 
 The concept is simple though: draw a line
 around the data you need
@@ -91,5 +93,3 @@ http://geekswithblogs.net/Optikal/archive/2013/05/05/152869.aspx
         when the invariant has been violated.  Then take the
         appropriate actions (e.g. send an email to notify somebody,
         or possibly execute compensating actions).
-
-_[[Home|Home]]_
