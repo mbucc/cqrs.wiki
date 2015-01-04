@@ -1,9 +1,11 @@
 _[[Home|Home]]_
 
-The events are the verbs 
-in your problem domain.
-They are things that happen 
-that lead to new information 
+As opposed to commands,
+which may or may not happen,
+events are things that did happen.
+They are the verbs 
+in your problem domain
+and lead to new information 
 in your problem domain.
 
 They are written in the past tense.
