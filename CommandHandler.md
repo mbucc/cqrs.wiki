@@ -13,7 +13,7 @@ One sequence of steps is:
 
 ## Persistence
 
-Saving events is the only place a CQRS system needs to worry about concurrency.
+Saving events is the only place a system that splits the responsibilities of commands and queries needs to worry about concurrency.
 
 1. event store: knows sequence # of the last event applied to the command's aggregate
 2. command handler: knows the sequence # of the last event it read
