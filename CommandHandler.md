@@ -1,3 +1,5 @@
+_[[Home|Home]]_
+
 From: http://cqrs.nu/Faq/command-handlers
 
 A command handler receives a command, tries to "apply" it, and returns either success or error.
