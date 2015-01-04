@@ -3,6 +3,12 @@ _[[Home|Home]]_
 Requests that can be accepted or rejected. 
 A request emits zero or more events.
 
+Like [[Event|Event]]s,
+they are the verbs in your system.
+They model what the user
+considers to be an operation;
+for example, OrderDrink.
+
 Typically written with active voice; for example,
 * ViewPage
 * AddComment
