@@ -15,7 +15,7 @@ and split them on a
 [[ConsistencyBoundary|ConsistencyBoundary]].
 
 The term aggregate root
-comes from domain driven design.
+is used in domain driven design [HAYW].
 It is created in a way
 that is can ensure 
 business rules are met;
@@ -32,6 +32,10 @@ Cross-aggregate invariants
 (for example, you can't Order a Product
 that is out of stock) cannot
 be guaranteed within
-one Aggregate root.
-http://www.methodsandtools.com/archive/archive.php?id=97p2
+one Aggregate root [HAYW].
+
+Introduction to Domain Driven Design, Winter 2009, Dan Haywood http://www.methodsandtools.com/archive/archive.php?id=97
+
+[HAYW] Haywood, Dan (Winter, 2009). Introduction to Domain Driven Design. Methods & Tools. Retrieved from 
+http://www.methodsandtools.com/archive/archive.php?id=97
 
