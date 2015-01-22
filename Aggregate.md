@@ -16,9 +16,10 @@ and split them on a
 
 The term aggregate root
 is used in domain driven design [HAYW].
-It is created in a way
-that is can ensure 
-business rules are met;
+An aggregate root contains 
+just enough mutable state
+that it can guarantee 
+a business rule or rules are kept;
 for example, 
 an OrderItem cannot be updated
 after the Order has shipped.
