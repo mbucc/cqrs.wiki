@@ -16,3 +16,9 @@ in that tutorial include:
 * [[Aggregate|Aggregate]] - noun, ideally contained within a [[ConsistencyBoundary|ConsistencyBoundary]]
 * [[BusinessInvariant|BusinessInvariant]] - business rules
 * [[ReadModel|ReadModel]] - the queries
+
+
+----
+Dumping ground for relevant projects links:
+
+Simple CQRS example. https://github.com/gregoryyoung/m-r
