@@ -67,7 +67,10 @@ and is separate from other aggregates.
 
 We are all used to 
 a much longer chain
-of synchronous execution [DAHN, 16' 40"]:
+of synchronous execution [DAHN, 16' 40"], 
+where in addition to verifying the customer id,
+we might:
+
 * check coupon entered
 * check loyalty points
 * check shipping options
