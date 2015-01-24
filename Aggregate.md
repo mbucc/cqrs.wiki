@@ -15,9 +15,9 @@ and one product.
 because that is the capacity 
 of your concert hall.
 
-To be able to guarantee
-that the rules are kept,
-your system needs
+To guarantee
+that rules are kept,
+your need
 a consistent set of data.
 For example,
 
