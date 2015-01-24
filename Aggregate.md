@@ -65,8 +65,8 @@ for it's rules,
 has the data it needs,
 and is separate from other aggregates.
 
-A much more typical model for this transaction
-is a much longer chain
+We are all used to 
+a much longer chain
 of synchronous execution [DAHN, 16' 40"]:
 * check coupon entered
 * check loyalty points
