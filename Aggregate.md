@@ -17,7 +17,7 @@ of your concert hall.
 
 To guarantee
 that rules are kept,
-your need
+you need
 a consistent set of data.
 For example,
 
