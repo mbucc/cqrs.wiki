@@ -72,7 +72,7 @@ that is out of stock) cannot
 be guaranteed within
 one Aggregate root [HAYW].
 
-Introduction to Domain Driven Design, Winter 2009, Dan Haywood http://www.methodsandtools.com/archive/archive.php?id=97
+----
 
 
 [EDU1] Edument (n.d.) CQRS Frequently Asked Questions: Aggregates.  Retrieved from http://cqrs.nu/Faq/aggregates.
