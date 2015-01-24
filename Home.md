@@ -21,5 +21,5 @@ in that tutorial include:
 ----
 Dumping ground for relevant projects links:
 
-Simple CQRS example. https://github.com/gregoryyoung/m-r
-The open-source, functional database with Complex Event Processing in JavaScript.  https://github.com/EventStore/EventStore
+* Simple CQRS example. https://github.com/gregoryyoung/m-r
+* The open-source, functional database with Complex Event Processing in JavaScript.  https://github.com/EventStore/EventStore
