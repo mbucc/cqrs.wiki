@@ -23,3 +23,5 @@ Dumping ground for relevant projects links:
 
 * Simple CQRS example. https://github.com/gregoryyoung/m-r
 * The open-source, functional database with Complex Event Processing in JavaScript.  https://github.com/EventStore/EventStore
+* A Few Words on GUIDs. http://blog.stephencleary.com/2010/11/few-words-on-guids.html.  V4, 122 bits of randomness, 326 million billion --> 1% chance of collision.  NOTE: depends on quality of random number generator.  Based on Theo de Raadt's statements about Microsoft being at the forefront of "mitigations", I expect theirs is good.
+* Probability of duplicate GUID.  http://math.stackexchange.com/questions/33610/probability-of-duplicate-guid. The math of computing probability of a GUID collision
